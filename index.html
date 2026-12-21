@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Partes de un computador presentado de forma interactiva 3D</title>
+  <!-- Script oficial de Google Model Viewer -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #111827;
+      color: #f9fafb;
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+    header {
+      padding: 1rem;
+      text-align: center;
+      background-color: #1f2937;
+      border-bottom: 1px solid #374151;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.25rem;
+    }
+    model-viewer {
+      width: 100%;
+      flex: 1;
+      background-color: #111827;
+      --poster-color: transparent;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Modelo 3D: Partes de un computador</h1>
+  </header>
+  <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
+
+<model-viewer src="computer.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+    <button class="Hotspot" slot="hotspot-1" data-position="-0.5093838525701195m 5.108367223488465m 1.503247221704666m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">1. Monitor</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-position="1.0483205008050547m 4.198499420788062m -2.481950872508064m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">2. Torre/Gabinete (CPU externa)</div>
+    </button><button class="Hotspot" slot="hotspot-3" data-position="1.2550469781251772m 3.22058667906112m -0.0027782739134019074m" data-normal="0.9462028714732165m 0.3235739884722457m -5.271689403542358e-8m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">3. Teclado</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-position="1.01963509698776m 3.137803310842623m -1.3762113101203635m" data-normal="0.8837111245114783m -0.0000873862769425983m -0.4680327347294177m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">4. Ratón (mouse)</div>
+    </button><button class="Hotspot" slot="hotspot-6" data-position="-0.6351119529089839m 3.120509295414445m -1.825826571435708m" data-normal="0m 0.9999999999999868m -1.6292067894774226e-7m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">5. Cables de conexión</div>
+    </button><button class="Hotspot" slot="hotspot-7" data-position="1.2432673082390655m 3.1365215703979037m 2.288310483349684m" data-normal="0m 0.9999999999999869m -1.6292067894774226e-7m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">6. Alfombrilla</div>
+    </button><button class="Hotspot" slot="hotspot-8" data-position="1.2800886173261832m 3.120510161477717m 3.4900319088235836m" data-normal="0m 0.9999999999999868m -1.6292067894774226e-7m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">7. Escritorio/Mesa</div>
+    </button><button class="Hotspot" slot="hotspot-10" data-position="1.0800005811736857m 5.044198513291117m -3.3255678243673468m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">8. Bahías/ranuras frontales</div>
+    </button><button class="Hotspot" slot="hotspot-11" data-position="1.083802571213452m 4.544170597431881m -2.768252724543545m" data-normal="0.9999999999999433m 3.2584142672930505e-7m -8.742280499518524e-8m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">9. Puerto frontales (USB)</div>
+    </button><button class="Hotspot" slot="hotspot-12" data-position="1.0489786648872137m 3.7493097873336074m -3.301279847503312m" data-normal="0.9999999999999167m -7.54978997097336e-8m -4.013392589374827e-7m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">10. Rejilla de ventilación.</div>
+    </button><button class="Hotspot" slot="hotspot-13" data-position="1.1326309929776242m 3.378171476018963m -3.2911251418495198m" data-normal="0.9999999999999963m 1.2246471205453327e-16m 8.742278000372475e-8m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">11. Botón de encendido</div>
+    </button><button class="Hotspot" slot="hotspot-14" data-position="-0.7107527278318868m 3.1213868213488642m -0.25472761458240933m" data-normal="0m -0.9999999999999868m 1.6292067894774226e-7m" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">12. Soporte/Base monitor</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
