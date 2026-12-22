@@ -1,0 +1,60 @@
+/* Punto blanco sobre el modelo 3D */
+.Hotspot {
+  background: #ffffff;
+  border-radius: 32px;
+  border: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  box-sizing: border-box;
+  cursor: pointer;
+  height: 18px;
+  width: 18px;
+  padding: 6px;
+  position: relative;
+  transition: opacity 0.3s;
+}
+
+/* Cuando el punto queda detrás del modelo 3D, se vuelve semitransparente */
+.Hotspot:not([data-visible]) {
+  background: transparent;
+  border: 2px solid #ffffff;
+  box-shadow: none;
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+/* Tarjeta con el nombre de las partes del computador */
+.HotspotAnnotation {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  color: #111827;
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  left: calc(100% + 8px);
+  padding: 4px 8px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+
+/* Ocultar el texto cuando el punto está detrás de las partes del computador */
+.Hotspot:not([data-visible]) > * {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Ajuste automático para pantallas de celular */
+@media (max-width: 600px) {
+  .Hotspot {
+    height: 12px;
+    width: 12px;
+    padding: 3px;
+  }
+  .HotspotAnnotation {
+    font-size: 8px;
+    padding: 2px 5px;
+    left: calc(100% + 4px);
+  }
+}
