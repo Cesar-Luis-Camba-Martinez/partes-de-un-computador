@@ -61,7 +61,7 @@
 
 /* Barra de progreso de carga del modelo 3D */
 .progress-bar {
-  position: absolute;
+  position: relative;
   bottom: 0;
   left: 0;
   width: 100%;
