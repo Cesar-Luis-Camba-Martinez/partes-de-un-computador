@@ -39,8 +39,8 @@ Después, abrir `http://localhost:8000` en el navegador.
 | 9 | Rejilla de ventilación |
 | 10 | Botón de encendido |
 | 11 | Botón de reinicio  |
-| 11 | Escritorio/mesa de trabajo |
-| 12 | Soporte/base del monitor |
+| 12 | Escritorio/mesa de trabajo |
+| 13 | Soporte/base del monitor |
 
 ## Modificar los puntos
 
