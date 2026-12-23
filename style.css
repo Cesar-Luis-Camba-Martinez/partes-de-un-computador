@@ -59,15 +59,16 @@
   }
 }
 
-/* Barra de progreso del modelo 3D a ancho completo en el borde inferior */
+/* Barra de progreso del modelo 3D */
 .progress-bar {
   position: absolute;
-  bottom: 0;
-  left: 0;
-  width: 100%;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(320px, 80vw);
   height: 8px;
   background-color: rgba(255, 255, 255, 0.2);
-  border-radius: 0;
+  border-radius: 999px;
   overflow: hidden;
   z-index: 10;
   transition: opacity 0.3s ease;
@@ -82,12 +83,6 @@
   width: 0%;
   height: 100%;
   background-color: #38bdf8;
-  border-radius: 0;
+  border-radius: 999px;
   transition: width 0.2s ease;
-}
-
-@media (max-width: 600px) {
-  .progress-bar {
-    height: 6px;
-  }
 }
