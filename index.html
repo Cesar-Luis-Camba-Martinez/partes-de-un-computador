@@ -36,21 +36,6 @@
     }
   </style>
 </head>
-<script>
-  const viewer = document.querySelector('model-viewer');
-  const progressBar = viewer?.querySelector('.progress-bar');
-  const updateBar = viewer?.querySelector('.update-bar');
-
-  viewer?.addEventListener('progress', (event) => {
-    const progress = event.detail.totalProgress;
-    if (updateBar) {
-      updateBar.style.width = `${Math.round(progress * 100)}%`;
-    }
-    if (progressBar && progress < 1) {
-      progressBar.classList.remove('hide');
-    }
-  });
-</script>
 
 <body>
   <header>
@@ -58,7 +43,7 @@
   </header>
   <!-- Pega aquí tu etiqueta <model-viewer> exportada del editor -->
 
- <model-viewer src="computer.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
+  <model-viewer src="computer.glb" ar ar-modes="webxr scene-viewer quick-look" camera-controls tone-mapping="neutral" poster="poster.webp" shadow-intensity="1">
     <button class="Hotspot" slot="hotspot-1" data-position="-0.5093838525701195m 5.108367223488465m 1.503247221704666m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
         <div class="HotspotAnnotation">1. Monitor</div>
     </button><button class="Hotspot" slot="hotspot-2" data-position="1.0483205008050547m 4.198499420788062m -2.481950872508064m" data-normal="1m 0m 0m" data-visibility-attribute="visible">
@@ -90,6 +75,20 @@
     <button slot="ar-button" id="ar-button">
         View in your space
     </button>
- </model-viewer>
+  </model-viewer>
+  <script>
+    // Se espera a que el componente model-viewer esté definido antes de consultarlo
+    customElements.whenDefined('model-viewer').then(() => {
+      const viewer = document.querySelector('model-viewer');
+      const progressBar = viewer.querySelector('.progress-bar');
+      const updateBar = viewer.querySelector('.update-bar');
+
+      viewer.addEventListener('progress', (event) => {
+        const progress = event.detail.totalProgress;
+        updateBar.style.width = `${Math.round(progress * 100)}%`;
+        progressBar.classList.toggle('hide', progress >= 1);
+      });
+    });
+  </script>
 </body>
 </html>
