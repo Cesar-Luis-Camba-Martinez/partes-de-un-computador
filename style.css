@@ -14,7 +14,7 @@
 }
 
 /* Cuando el punto queda detrás del modelo 3D, se vuelve semitransparente */
-.Hotspot:not([data-visible]) {
+.Hotspot:not([visible]) {
   background: transparent;
   border: 2px solid #ffffff;
   box-shadow: none;
