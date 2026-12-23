@@ -1,6 +1,6 @@
 # Guía de Contribución (CONTRIBUTING.md)
 
-¡Gracias por tu interés en contribuir al **Entorno Digital Interactivo para el Aprendizaje y Análisis Numérico-Gráfico de Ecuaciones Algebraicas**!
+¡Gracias por tu interés en contribuir al **Entorno Digital Interactivo para el Aprendizaje y Análisis Numérico-Gráfico de las partes del computador**!
 
 Este proyecto es un **Recurso Educativo Abierto (REA)** de arquitectura web autocontenida, diseñado para apoyar la enseñanza y el aprendizaje de las ciencias matemáticas en Educación General Básica (Subnivel Básica Superior) y Bachillerato Técnico. Tu colaboración es fundamental para garantizar la sostenibilidad, el rigor pedagógico, la accesibilidad universal y la calidad técnica de la plataforma.
 
@@ -16,8 +16,8 @@ Al participar en este proyecto, te comprometes a mantener un entorno inclusivo, 
 
 Puedes colaborar en el desarrollo y mejora del proyecto a través de las siguientes líneas de acción:
 
-1. **Reportar Errores (Bugs):** Identificar fallos en los cálculos algebraicos paso a paso, errores de renderizado en el lienzo de Canvas, o inconvenientes de usabilidad.
-2. **Proponer Nuevas Funcionalidades:** Sugerir herramientas de visualización gráfica, nuevos tipos de ecuaciones o funcionalidades didácticas complementarias.
+1. **Reportar Errores (Bugs):** Identificar fallos en la enumeración de las partes del computador paso a paso, errores de renderizado, o inconvenientes de usabilidad.
+2. **Proponer Nuevas Funcionalidades:** Sugerir herramientas de visualización gráfica.
 3. **Mejorar la Documentación:** Corregir erratas, ampliar explicaciones teóricas, mejorar metadatos o guías de uso pedagógico.
 4. **Optimizar la Accesibilidad y Rendimiento (UX/UI):** Colaborar en el cumplimiento de las pautas WCAG 2.1 / WAI-ARIA y mejorar la adaptabilidad del sitio en dispositivos móviles.
 
