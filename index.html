@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <link rel="stylesheet" href="style.css">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Partes de un computador presentado de forma interactiva 3D</title>
@@ -35,6 +34,7 @@
       --poster-color: transparent;
     }
   </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
@@ -75,21 +75,5 @@
         View in your space
     </button>
  </model-viewer>
-
-<script>
-  const viewer = document.querySelector('model-viewer');
-  const progressBar = viewer?.querySelector('.progress-bar');
-  const updateBar = viewer?.querySelector('.update-bar');
-
-  viewer?.addEventListener('progress', (event) => {
-    const progress = event.detail.totalProgress;
-    if (updateBar) {
-      updateBar.style.width = `${Math.round(progress * 100)}%`;
-    }
-    if (progressBar && progress < 1) {
-      progressBar.classList.remove('hide');
-    }
-  });
-</script>
 </body>
 </html>
