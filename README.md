@@ -38,7 +38,8 @@ Después, abrir `http://localhost:8000` en el navegador.
 | 8 | Puertos frontales (USB) |
 | 9 | Rejilla de ventilación |
 | 10 | Botón de encendido |
-| 11 | Escritorio/mesa |
+| 11 | Botón de reinicio  |
+| 11 | Escritorio/mesa de trabajo |
 | 12 | Soporte/base del monitor |
 
 ## Modificar los puntos
