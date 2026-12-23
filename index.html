@@ -75,5 +75,21 @@
         View in your space
     </button>
  </model-viewer>
+
+<script>
+  const viewer = document.querySelector('model-viewer');
+  const progressBar = viewer?.querySelector('.progress-bar');
+  const updateBar = viewer?.querySelector('.update-bar');
+
+  viewer?.addEventListener('progress', (event) => {
+    const progress = event.detail.totalProgress;
+    if (updateBar) {
+      updateBar.style.width = `${Math.round(progress * 100)}%`;
+    }
+    if (progressBar && progress < 1) {
+      progressBar.classList.remove('hide');
+    }
+  });
+</script>
 </body>
 </html>
