@@ -62,7 +62,7 @@
 /* Barra de progreso del modelo 3D anclada abajo */
 .progress-bar {
   position: absolute;
-  bottom: 16px;
+  bottom: 0;
   left: 50%;
   transform: translateX(-50%);
   width: min(420px, calc(100% - 32px));
