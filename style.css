@@ -86,11 +86,13 @@
   border-radius: 999px;
   transition: width 0.2s ease;
 }
+
+/* Pie de página */
 .footer.card {
-  blackground: #172235;
-  border: 1px solid #3445d;
+  background: #172235;
+  border: 1px solid #334155;
   border-radius: 12px;
-  paddign: 16 px 18 px;
+  padding: 16px 18px;
 }
 
 .footer-credits {
