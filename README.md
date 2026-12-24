@@ -29,7 +29,7 @@ Después, abrir `http://localhost:8000` en el navegador.
 
 | Número | Parte |
 |---|---|
-| 1 | Pantalla del monitor |
+| 1 | Pantalla del monitor (Pantalla LCD) |
 | 2 | Marco del monitor |
 | 3 | Torre/gabinete (CPU externa) |
 | 4 | Teclado |
