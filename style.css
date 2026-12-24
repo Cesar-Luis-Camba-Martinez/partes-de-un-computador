@@ -13,7 +13,7 @@
   transition: opacity 0.3s;
 }
 
-/* Cuando el punto queda detrás del modelo 3D, se vuelve semitransparente */
+/* Cuando el punto queda detrás del modelo 3D se vuelve semitransparente */
 .Hotspot:not([data-visible]) {
   background: transparent;
   border: 2px solid #ffffff;
