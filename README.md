@@ -29,19 +29,20 @@ Después, abrir `http://localhost:8000` en el navegador.
 
 | Número | Parte |
 |---|---|
-| 1 | Monitor |
-| 2 | Torre/gabinete (CPU externa) |
-| 3 | Teclado |
-| 4 | Ratón (mouse) |
-| 5 | Cables de conexión |
-| 6 | Alfombrilla |
-| 7 | Bahías/ranuras frontales |
-| 8 | Puertos frontales (USB) |
-| 9 | Rejilla de ventilación |
-| 10 | Botón de encendido |
-| 11 | Botón de reinicio  |
-| 12 | Escritorio/mesa de trabajo |
-| 13 | Soporte/base del monitor |
+| 1 | Pantalla del monitor |
+| 2 | Marco del monitor |
+| 3 | Torre/gabinete (CPU externa) |
+| 4 | Teclado |
+| 5 | Ratón (mouse) |
+| 6 | Cables de conexión |
+| 7 | Alfombrilla |
+| 8 | Bahías/ranuras frontales |
+| 9 | Puertos frontales (USB) |
+| 10 | Rejilla de ventilación |
+| 11 | Botón de encendido |
+| 12 | Botón de reinicio  |
+| 13 | Escritorio/mesa de trabajo |
+| 14 | Soporte/base del monitor |
 
 ## Modificar los puntos
 
