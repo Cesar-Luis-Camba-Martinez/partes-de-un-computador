@@ -1,4 +1,4 @@
-// Se espera a que el componente model-viewer esté definido antes de consultarlo
+// Se espera a que el componente de model-viewer esté definido antes de consultarlo
 customElements.whenDefined('model-viewer').then(() => {
   const viewer = document.querySelector('model-viewer');
   const progressBar = viewer.querySelector('.progress-bar');
