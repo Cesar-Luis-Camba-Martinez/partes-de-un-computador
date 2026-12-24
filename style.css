@@ -86,6 +86,12 @@
   border-radius: 999px;
   transition: width 0.2s ease;
 }
+.footer.card {
+  blackground: #172235;
+  border: 1px solid #3445d;
+  border-radius: 12px;
+  paddign: 16 px 18 px;
+}
 
 .footer-credits {
   color: #8493a8;
