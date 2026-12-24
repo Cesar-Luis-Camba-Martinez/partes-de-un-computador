@@ -7,7 +7,7 @@ Página web que muestra un modelo 3D de un computador de escritorio. Al tocar o 
 - `index.html`: estructura de la página, visor 3D y puntos con sus etiquetas.
 - `style.css`: estilos de los puntos y de las etiquetas.
 - `computer.glb`: modelo 3D del computador en formato GLB.
-- 'poster.webp': poster en formato webp de las partes básicas de un computador.
+- `poster.webp`: poster en formato webp de las partes básicas de un computador.
 
 Falta el archivo `poster.webp`, que el visor usa como imagen de carga. Si no se añade, la página funciona igual, pero no se mostrará esa imagen mientras carga el modelo.
 
