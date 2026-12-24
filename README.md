@@ -15,7 +15,7 @@ Falta el archivo `poster.webp`, que el visor usa como imagen de carga. Si no se 
 
 Se necesita un navegador actual y conexión a internet, porque el visor `model-viewer` 3.5.0 se carga desde el CDN de Google.
 
-## Cómo ejecutarlo
+## ¿Cómo ejecutarlo?
 
 No conviene abrir `index.html` con doble clic. Los navegadores suelen bloquear la carga de `computer.glb` cuando la página se abre desde el disco. Lo recomendable es levantar un servidor local desde la carpeta del proyecto:
 
