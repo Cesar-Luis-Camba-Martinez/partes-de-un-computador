@@ -88,13 +88,6 @@
 }
 
 /* Pie de página */
-.footer.card {
-  background: #172235;
-  border: 1px solid #334155;
-  border-radius: 12px;
-  padding: 16px 18px;
-}
-
 .footer-credits {
   color: #8493a8;
   text-align: center;
