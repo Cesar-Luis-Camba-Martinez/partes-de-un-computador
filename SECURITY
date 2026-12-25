@@ -1,6 +1,6 @@
 Política de Seguridad (SECURITY.md)
-El Entorno Digital Interactivo para el Aprendizaje y Análisis Numérico-Gráfico de Ecuaciones Algebraicas toma muy en serio la seguridad de la información y la integridad de su código. Al tratarse de un Recurso Educativo Abierto (REA) alojado en GitHub Pages y desarrollado con tecnologías web del lado del cliente (HTML5, CSS3 y JavaScript puro), los riesgos asociados suelen limitarse a fallos de lógica matemática, vulnerabilidades en dependencias o scripts externos, o problemas de robustez en el navegador.
-
+El Entorno Digital Interactivo para el Aprendizaje y Análisis Numérico-Gráfico de las partes del computador.
+ 
 Versiones Soportadas
 Actualmente, se da soporte y actualizaciones de seguridad únicamente a la versión principal en producción de la aplicación.
 
