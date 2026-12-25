@@ -20,11 +20,19 @@ customElements.whenDefined('model-viewer').then(() => {
     info.hidden = false;
   });
 
-  // Al tocar un punto, enfocar la parte y mostrar su nombre
+  // Al tocar un punto: enfocar la parte y mostrar su nombre y descripción
   document.querySelectorAll('.Hotspot').forEach((hotspot) => {
     hotspot.addEventListener('click', () => {
       viewer.cameraTarget = hotspot.dataset.position;
-      info.textContent = hotspot.querySelector('.HotspotAnnotation').textContent;
+
+      const title = document.createElement('strong');
+      title.textContent = hotspot.querySelector('.HotspotAnnotation').textContent;
+
+      const description = document.createElement('p');
+      description.textContent = hotspot.dataset.description;
+      description.style.margin = '6px 0 0';
+
+      info.replaceChildren(title, description);
       info.hidden = false;
     });
   });
