@@ -2,7 +2,7 @@
 
 ¡Gracias por tu interés en contribuir al **Entorno Digital Interactivo para el Aprendizaje y Análisis Numérico-Gráfico de las partes del computador**!
 
-Este proyecto es un **Recurso Educativo Abierto (REA)** de arquitectura web autocontenida, diseñado para apoyar la enseñanza y el aprendizaje de las ciencias matemáticas en Educación General Básica (Subnivel Básica Superior) y Bachillerato Técnico. Tu colaboración es fundamental para garantizar la sostenibilidad, el rigor pedagógico, la accesibilidad universal y la calidad técnica de la plataforma.
+Este proyecto es un **Recurso Educativo Abierto (REA)** de arquitectura web autocontenida, diseñado para apoyar la enseñanza y el aprendizaje de las ciencias computacionales en Educación General Básica (Subnivel Básica Superior) y Bachillerato Técnico. Tu colaboración es fundamental para garantizar la sostenibilidad, el rigor pedagógico, la accesibilidad universal y la calidad técnica de la plataforma.
 
 ---
 
